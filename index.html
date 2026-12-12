@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0e1410" />
+  <title>Wedding Invitation — Muhammad Qasim &amp; Mehreen Sadaf</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Ambient Floating Gold Dust Canvas -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- =========================================================
+       STAGE 1: ORNATE DOUBLE-DOOR COVER (USER IMAGE)
+       ========================================================= -->
+  <section id="door-stage" class="door-stage" aria-label="Wedding Invitation Cover">
+    <div class="door-ambient-bg" aria-hidden="true"></div>
+    <div class="door-scene">
+      <!-- Warm Golden Light & Sparkle Glow Revealed in the Center Gap -->
+      <div class="door-light-beam" aria-hidden="true"></div>
+
+      <!-- Left Door Half -->
+      <div class="door-panel door-left" aria-hidden="true">
+        <img src="assets/door-cover.jpg" alt="" class="door-img door-img-left" />
+        <div class="door-inner-gold-edge door-edge-left"></div>
+      </div>
+
+      <!-- Right Door Half -->
+      <div class="door-panel door-right" aria-hidden="true">
+        <img src="assets/door-cover.jpg" alt="" class="door-img door-img-right" />
+        <div class="door-inner-gold-edge door-edge-right"></div>
+      </div>
+
+      <!-- Center Interactive Hotspot over the Wedding Invitation Seal -->
+      <button id="open-door-btn" class="seal-hotspot" type="button" aria-label="Open Wedding Invitation">
+        <span class="seal-pulse-ring" aria-hidden="true"></span>
+        <span class="seal-tap-pill">Tap to Open</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STAGE 2: CIRCULAR ARABIC CALLIGRAPHY BISMILLAH REVEAL
+       ========================================================= -->
+  <section id="bismillah-stage" class="bismillah-stage" aria-label="Bismillah Blessing" aria-hidden="true">
+    <div class="bismillah-ambient-bg" aria-hidden="true"></div>
+    <div class="bismillah-frame">
+      <!-- Clean Golden Sanctuary Backdrop -->
+      <img src="assets/bismillah-bg.jpg" alt="" class="bismillah-bg-img" aria-hidden="true" />
+
+      <!-- Golden Circular Particle Halo (strictly surrounds Bismillah) -->
+      <canvas id="halo-canvas" class="halo-canvas" aria-hidden="true"></canvas>
+
+      <!-- Animated Circular Bismillah Calligraphy PNG -->
+      <div class="bismillah-circle-wrap">
+        <div class="bismillah-calligraphy-box">
+          <img src="assets/bismillah-calligraphy.png" alt="Bismillah-ir-Rahman-ir-Rahim"
+            class="bismillah-calligraphy-img" />
+        </div>
+        <p class="bismillah-translation">
+          In the Name of Allah, the Most Gracious, the Most Merciful
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STAGE 3: MAIN WEDDING INVITATION WEBSITE
+       ========================================================= -->
+  <main id="invitation-main" class="invitation-main" aria-hidden="true">
+    <!-- Top Navigation -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#hero" class="brand-monogram">Q &amp; M</a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#story">Blessing</a>
+          <a href="#events">Events</a>
+          <a href="#venue">Venue</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-arch-card">
+        <div class="hero-bismillah-mini" dir="rtl" lang="ar">
+          بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+        </div>
+        <p class="hero-bismillah-sub">In the Name of Allah, the Most Gracious, the Most Merciful</p>
+
+        <div class="divider-ornament" aria-hidden="true">
+          <span></span><i>✦</i><span></span>
+        </div>
+
+        <p class="parents-invite">
+          With the blessings of Almighty Allah and the love of their families,<br />
+          we cordially invite you to celebrate the wedding of
+        </p>
+
+        <h1 class="couple-names" aria-label="Muhammad Qasim and Mehreen Sadaf">
+          <span class="name-script" id="groom-name" data-text="Muhammad Qasim"></span>
+          <span class="name-amp" id="couple-amp">&amp;</span>
+          <span class="name-script" id="bride-name" data-text="Mehreen Sadaf"></span>
+        </h1>
+
+        <p class="wedding-date-banner">
+          <span>December 24 – 25, 2026</span>
+          <span class="dot">•</span>
+          <span>Mehndi &amp; Baraat</span>
+        </p>
+
+        <!-- Live Countdown -->
+        <div class="countdown" id="countdown" aria-label="Countdown to the wedding">
+          <div class="count-box">
+            <span class="count-num" id="cd-days">00</span>
+            <span class="count-label">Days</span>
+          </div>
+          <div class="count-box">
+            <span class="count-num" id="cd-hours">00</span>
+            <span class="count-label">Hours</span>
+          </div>
+          <div class="count-box">
+            <span class="count-num" id="cd-mins">00</span>
+            <span class="count-label">Minutes</span>
+          </div>
+          <div class="count-box">
+            <span class="count-num" id="cd-secs">00</span>
+            <span class="count-label">Seconds</span>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#events" class="btn-primary">View Wedding Schedule</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quranic Verse & Blessing -->
+    <section id="story" class="section verse-section reveal-on-scroll">
+      <div class="container">
+        <div class="verse-card">
+          <p class="verse-arabic" dir="rtl" lang="ar">
+            وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم
+            مَّوَدَّةً وَرَحْمَةً
+          </p>
+          <p class="verse-english">
+            “And of His signs is that He created for you from yourselves mates that you may find
+            tranquility in them; and He placed between you affection and mercy.”
+          </p>
+          <span class="verse-ref">Surah Ar-Rum (30:21)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wedding Events Section -->
+    <section id="events" class="section events-section reveal-on-scroll">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">The Celebrations</span>
+          <h2>Wedding Events</h2>
+          <p>Join us for two cherished evenings filled with prayer, joy, and togetherness.</p>
+        </div>
+
+        <div class="events-grid">
+          <!-- Event 1: Mehndi -->
+          <article class="event-card">
+            <div class="event-badge">Day 01 • Thursday</div>
+            <div class="event-icon" aria-hidden="true">✨</div>
+            <h3>Mehndi</h3>
+            <p class="event-date">Thursday, December 24, 2026</p>
+            <p class="event-time">8:00 PM — Mehndi &amp; Dinner</p>
+          </article>
+
+          <!-- Event 2: Baraat -->
+          <article class="event-card event-card-featured">
+            <div class="event-badge">Day 02 • Friday</div>
+            <div class="event-icon" aria-hidden="true">🕌</div>
+            <h3>Baraat &amp; Nikah</h3>
+            <p class="event-date">Friday, December 25, 2026</p>
+            <ul class="event-timeline">
+              <li><span>1:00 PM</span>Welcome &amp; Reception</li>
+              <li><span>1:30 PM</span>Nikah Ceremony</li>
+              <li><span>2:00 PM</span>Dawat-e-Khaas</li>
+              <li><span>4:00 PM</span>Rukhsati</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Official Wedding Venue Section -->
+    <section id="venue" class="section venue-section reveal-on-scroll">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">The Venue</span>
+          <h2>Jamal Marriage Hall</h2>
+          <p>We look forward to welcoming you at our wedding celebration.</p>
+        </div>
+
+        <div class="venue-panel">
+          <div class="venue-info">
+            <div class="venue-badge">Official Wedding Venue</div>
+            <h3>Jamal Marriage Hall</h3>
+            <p class="venue-address">
+              Race Course Road (Ghordor Rd),<br />
+              Faqirpura, Fareed Town,<br />
+              Gujranwala, Pakistan
+            </p>
+            <a href="https://maps.app.goo.gl/A2i4unEk9ZVdUwNp8" target="_blank" rel="noopener noreferrer"
+              class="btn-primary venue-directions-btn">
+              Get Directions
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="venue-map-wrap">
+            <iframe title="Jamal Marriage Hall Location Map"
+              src="https://maps.google.com/maps?ll=32.1527722,74.207913&amp;z=17&amp;output=embed" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            <div class="venue-heart-pin" aria-hidden="true">
+              <span class="heart-pulse-ring"></span>
+              <span class="heart-pin-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+              </span>
+              <span class="heart-pin-label">Jamal Marriage Hall</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p class="footer-arabic" dir="rtl" lang="ar">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا
+        فِي خَيْرٍ</p>
+      <p class="footer-note">May Allah bless you both and unite you in goodness • Muhammad Qasim &amp; Mehreen Sadaf
+      </p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
