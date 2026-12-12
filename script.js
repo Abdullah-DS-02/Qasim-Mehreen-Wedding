@@ -36,7 +36,7 @@
     // Enter main wedding invitation right after the door slide & Bismillah reveal complete
     autoEnterTimer = setTimeout(() => {
       enterMainInvitation();
-    }, 4800);
+    }, 3800);
   }
 
   /* ---------------------------------------------------------
