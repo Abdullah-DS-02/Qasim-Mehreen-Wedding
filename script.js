@@ -106,10 +106,10 @@
     const groomText = groomEl?.dataset.text || "Muhammad Qasim";
     const brideText = brideEl?.dataset.text || "Mehreen Sadaf";
 
-    typeText(groomEl, groomText, 72, () => {
+    typeText(brideEl, brideText, 72, () => {
       ampEl?.classList.add("is-shown");
       setTimeout(() => {
-        typeText(brideEl, brideText, 75);
+        typeText(groomEl, groomText, 75);
       }, 260);
     });
   }
